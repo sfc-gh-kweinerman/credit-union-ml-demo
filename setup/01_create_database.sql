@@ -1,0 +1,9 @@
+-- Credit Union ML Demo: Database & Schema Setup
+-- Run this first to create the environment
+
+CREATE DATABASE IF NOT EXISTS ML_DEMO;
+CREATE SCHEMA IF NOT EXISTS ML_DEMO.CREDIT_UNION;
+
+USE DATABASE ML_DEMO;
+USE SCHEMA CREDIT_UNION;
+USE WAREHOUSE DEMO_WH;

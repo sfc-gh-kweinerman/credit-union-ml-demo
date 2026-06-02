@@ -1,0 +1,13 @@
+definition_version: "2"
+
+entities:
+  credit_union_ml_demo:
+    type: notebook
+    identifier:
+      name: CREDIT_UNION_ML_DEMO
+      schema: CREDIT_UNION
+      database: ML_DEMO
+    notebook_file: credit_union_ml_demo.ipynb
+    artifacts:
+      - credit_union_ml_demo.ipynb
+    query_warehouse: DEMO_WH
